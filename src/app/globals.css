@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+:root {
+  --bg-canvas: #060911;
+  --bg-surface: #0d1320;
+  --bg-elevated: #131b2e;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --accent-emerald: #10b981;
+  --accent-gold: #f59e0b;
+  --accent-cyan: #06b6d4;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: #f8fafc;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(19, 27, 46, 0.85), rgba(10, 15, 28, 0.92));
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.stadium-grid {
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(16, 185, 129, 0.12), transparent 45%),
+    radial-gradient(circle at 80% 10%, rgba(245, 158, 11, 0.08), transparent 40%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size:
+    auto,
+    auto,
+    48px 48px,
+    48px 48px;
+}
