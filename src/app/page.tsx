@@ -9,6 +9,7 @@ import {
   Users,
 } from "lucide-react";
 import { PublicNavbar } from "@/components/shared/public-navbar";
+import { InstallAppButton } from "@/components/pwa/install-app-button";
 import { BentoSpotlight } from "@/components/ui/bento-spotlight";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -95,6 +96,7 @@ export default async function PublicHomePage() {
                 <Button asChild size="lg" variant="outline">
                   <Link href="/register">Player Registration</Link>
                 </Button>
+                <InstallAppButton label="Install App" size="lg" variant="secondary" />
               </div>
             </div>
 

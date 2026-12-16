@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useSession } from "next-auth/react";
 import { Gavel, Radio, Shield, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { InstallAppButton } from "@/components/pwa/install-app-button";
 import { cn } from "@/lib/utils";
 
 const PUBLIC_LINKS = [
@@ -61,6 +62,13 @@ export function PublicNavbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <InstallAppButton
+            label="Install"
+            size="sm"
+            variant="ghost"
+            hideWhenInstalled
+            className="hidden sm:inline-flex"
+          />
           <Link href="/matches?status=LIVE" className="hidden sm:inline-flex">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-rose-500/35 bg-rose-500/10 px-2.5 py-1 text-xs font-semibold text-rose-300">
               <Radio className="h-3 w-3 animate-pulse" />
