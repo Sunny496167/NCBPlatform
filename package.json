@@ -13,6 +13,7 @@
     "format:check": "prettier --check .",
     "seed": "tsx --conditions=react-server scripts/seed.ts",
     "migrate:indexes": "tsx --conditions=react-server scripts/migrate-indexes.ts",
+    "test": "vitest run",
     "prepare": "husky"
   },
   "lint-staged": {
